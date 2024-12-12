@@ -1,4 +1,4 @@
-#Welcome to The Laddu AUR Helper Wiki
+# Home
 
 ## Introduction
 **Laddu** is a lightweight AUR helper designed to make managing packages easy and efficient. Written in Python, Laddu uses syntax similar to `yay` and supports downloading packages from the AUR, GitHub, and your local hard drive. It also allows users to read the PKGBUILD before installation. With a size of around 3 MiB, Laddu is a compact and powerful tool for your package management needs.

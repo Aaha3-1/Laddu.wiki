@@ -6,6 +6,7 @@
 ## Features
 - **AUR Package Management**: Easily search, download, and install packages from the AUR.
 - **GitHub Integration**: Download packages directly from GitHub repositories.
+- **Alpm Package Managment**: install pacman packages quick and easy.
 - **Local Build Support**: Build packages from your local hard drive.
 - **PKGBUILD Viewing**: Read and review the PKGBUILD file before installing a package.
 - **Lightweight**: Compact size of around 3 MiB.

@@ -1,4 +1,3 @@
-# Installation
 Getting Laddu up and running on your system is straightforward. Follow these steps to install Laddu:
 
 Step-by-Step Installation Guide
@@ -6,16 +5,13 @@ Clone the Repository:
 
 First, you need to clone the Laddu repository from GitHub. Open your terminal and run:
 ```
-git clone https://github.com/yourusername/laddu
-Navigate to the Laddu Directory:
+git clone https://github.com/Aaha3-1/laddu
 ```
 
-Change to the directory where Laddu has been cloned:
-
+Navigate to the Laddu Directory:
 ```
 cd laddu
 ```
-Build the Package:
 
 Use the makepkg command to build the package. This will create a package that can be installed on your system:
 ```
